@@ -1,0 +1,14 @@
+# alertkit
+
+> Rule-based alerting for the argus intelligence platform. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [alertkit](https://docs.rs/alertkit): v0.1.0, Rule-based alerting for the argus intelligence platform
+
+## Docs
+
+- [alertkit site](https://alertkit.wyattau.com/)
+- [Source](https://github.com/WyattAu/alertkit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
