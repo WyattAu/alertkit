@@ -195,7 +195,7 @@ mod tests {
         assert_eq!(total_lines(&content), 3);
 
         // Offset past the end (log rotated): nothing relayed, offset resets.
-        assert!(pending_relay_lines(&content, 99).is_empty());
+        assert_eq!(pending_relay_lines(&content, 99), [] as [&str; 0]);
 
         let _ = fs::remove_file(&path);
         Ok(())
