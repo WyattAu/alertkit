@@ -31,3 +31,6 @@ indexing_slicing = "deny"
 panic = "deny"
 module_name_repetitions = "allow"
 multiple_crate_versions = "allow"
+
+[profile.test]
+overflow-checks = true
