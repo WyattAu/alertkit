@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-26T21:04:45Z",
-    "commit": "4393a0f",
+    "collected_at": "2026-12-29T05:02:25Z",
+    "commit": "fa242cb",
     "families": {
       "bench": {
         "data": {
@@ -11,14 +11,14 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-26T21:04:44Z",
+        "updated_at": "2026-12-29T05:02:23Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "alertkit",
-          "downloads": 67,
-          "downloads_recent": 67,
+          "downloads": 117,
+          "downloads_recent": 117,
           "source": "https://crates.io/crates/alertkit",
           "status": "ok",
           "version_local": "0.1.0",
@@ -27,26 +27,26 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-26T21:04:40Z",
+        "updated_at": "2026-12-29T05:02:21Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-13T20:51:50Z",
+            "at": "2026-12-27T13:18:48Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.846,
+          "pass_rate": 0.75,
           "repo": "WyattAu/alertkit",
-          "runs_completed": 13,
-          "runs_success": 11,
+          "runs_completed": 16,
+          "runs_success": 12,
           "source": "https://github.com/WyattAu/alertkit/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-26T21:04:41Z",
+        "updated_at": "2026-12-29T05:02:22Z",
         "ver": 1
       },
       "code": {
@@ -63,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-26T21:04:43Z",
+        "updated_at": "2026-12-29T05:02:22Z",
         "ver": 1
       },
       "competitors": {
@@ -72,7 +72,7 @@
             {
               "crate": "alertkit",
               "direct_deps": 7,
-              "downloads": 67,
+              "downloads": 117,
               "github": "WyattAu/alertkit",
               "license": null,
               "msrv": "n/a",
@@ -89,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-26T21:04:44Z",
+        "updated_at": "2026-12-29T05:02:23Z",
         "ver": 1
       },
       "docs": {
@@ -103,21 +103,21 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-26T21:04:44Z",
+        "updated_at": "2026-12-29T05:02:23Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 16,
+          "commits_90d": 19,
           "contributors": 2,
-          "last_commit_age_days": 2,
+          "last_commit_age_days": 1,
           "source": "git log/shortlog/tag",
           "status": "ok",
           "tags": 0
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-26T21:04:44Z",
+        "updated_at": "2026-12-29T05:02:23Z",
         "ver": 1
       },
       "graph": {
@@ -160,7 +160,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-26T21:04:44Z",
+        "updated_at": "2026-12-29T05:02:23Z",
         "ver": 1
       },
       "platform": {
@@ -179,40 +179,47 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-26T21:04:43Z",
+        "updated_at": "2026-12-29T05:02:22Z",
+        "ver": 1
+      },
+      "progress": {
+        "data": {
+          "files": 5,
+          "fixme": 0,
+          "hack": 0,
+          "lines": 637,
+          "open_issues": 0,
+          "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+          "status": "ok",
+          "todo": 0
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.progress",
+        "updated_at": "2026-12-29T05:02:24Z",
+        "ver": 1
+      },
+      "secrets": {
+        "data": {
+          "findings": 0,
+          "source": "gitleaks detect over working tree",
+          "status": "ok",
+          "tool": "gitleaks"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.secrets",
+        "updated_at": "2026-12-29T05:02:24Z",
         "ver": 1
       },
       "security": {
         "data": {
-          "advisories": [
-            {
-              "id": "RUSTSEC-2026-0649",
-              "package": "serde_json",
-              "title": "Deserializing RawValue from Map skips JSON validation"
-            },
-            {
-              "id": "RUSTSEC-2026-0650",
-              "package": "serde_json",
-              "title": "Parsing Value from untrusted input can overflow stack"
-            },
-            {
-              "id": "RUSTSEC-2026-0659",
-              "package": "serde_json",
-              "title": "Deserialization of `bool` in a map key can produce non-UTF-8 error message"
-            },
-            {
-              "id": "RUSTSEC-2026-0592",
-              "package": "url",
-              "title": "Stack overflow in `Url::origin()` on nested `blob:` URLs"
-            }
-          ],
-          "advisories_open": 4,
+          "advisories": [],
+          "advisories_open": 0,
           "source": "cargo audit (alertkit)",
           "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-26T21:04:43Z",
+        "updated_at": "2026-12-29T05:02:22Z",
         "ver": 1
       },
       "size": {
@@ -222,11 +229,212 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-26T21:04:44Z",
+        "updated_at": "2026-12-29T05:02:23Z",
         "ver": 1
       }
     },
-    "history": {},
+    "history": {
+      "cargo.downloads": [
+        {
+          "ts": "2026-12-26T20:12:32Z",
+          "value": 67.0
+        },
+        {
+          "ts": "2026-12-27T05:03:20Z",
+          "value": 79.0
+        },
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 79.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 103.0
+        }
+      ],
+      "ci.pass_rate.30d": [
+        {
+          "ts": "2026-12-26T20:12:32Z",
+          "value": 0.846
+        },
+        {
+          "ts": "2026-12-27T05:03:20Z",
+          "value": 0.857
+        },
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 0.857
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 0.8
+        }
+      ],
+      "ci.runs_completed.30d": [
+        {
+          "ts": "2026-12-26T20:12:32Z",
+          "value": 13.0
+        },
+        {
+          "ts": "2026-12-27T05:03:20Z",
+          "value": 14.0
+        },
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 14.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 15.0
+        }
+      ],
+      "code.files": [
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 5.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 5.0
+        }
+      ],
+      "code.lines": [
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 637.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 637.0
+        }
+      ],
+      "code.unsafe_blocks": [
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 1.0
+        }
+      ],
+      "code.unwraps": [
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 0.0
+        }
+      ],
+      "graph.deps_direct": [
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 7.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 7.0
+        }
+      ],
+      "graph.duplicate_crates": [
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 7.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 7.0
+        }
+      ],
+      "graph.lock_packages": [
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 228.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 228.0
+        }
+      ],
+      "progress.fixme": [
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 0.0
+        }
+      ],
+      "progress.open_issues": [
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 0.0
+        }
+      ],
+      "progress.todo": [
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 0.0
+        }
+      ],
+      "security.advisories.open": [
+        {
+          "ts": "2026-12-26T20:12:32Z",
+          "value": 4.0
+        },
+        {
+          "ts": "2026-12-27T05:03:20Z",
+          "value": 4.0
+        },
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 0.0
+        }
+      ],
+      "security.secrets_found": [
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 0.0
+        }
+      ],
+      "workspace.crate_count": [
+        {
+          "ts": "2026-12-26T20:12:32Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T05:03:20Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T05:30:47Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T13:18:54Z",
+          "value": 1.0
+        }
+      ]
+    },
     "metrics": [
       {
         "label": "measured",
@@ -240,7 +448,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/alertkit",
         "unit": "count",
-        "value": 67
+        "value": 117
       },
       {
         "label": "measured",
@@ -254,21 +462,105 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/alertkit/actions",
         "unit": "ratio",
-        "value": 0.846
+        "value": 0.75
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/alertkit/actions",
         "unit": "count",
-        "value": 13
+        "value": 16
       },
       {
         "label": "measured",
         "name": "security.advisories.open",
         "source": "cargo audit",
         "unit": "count",
-        "value": 4
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "code.lines",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 637
+      },
+      {
+        "label": "measured",
+        "name": "code.files",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 5
+      },
+      {
+        "label": "measured",
+        "name": "code.unsafe_blocks",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "code.unwraps",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "code.msrv",
+        "source": "Cargo.toml",
+        "unit": "text",
+        "value": "1.85"
+      },
+      {
+        "label": "measured",
+        "name": "graph.lock_packages",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 228
+      },
+      {
+        "label": "measured",
+        "name": "graph.deps_direct",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 7
+      },
+      {
+        "label": "measured",
+        "name": "graph.duplicate_crates",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 7
+      },
+      {
+        "label": "measured",
+        "name": "progress.todo",
+        "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "progress.fixme",
+        "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "progress.open_issues",
+        "source": "GitHub open issues+PRs",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "security.secrets_found",
+        "source": "gitleaks detect",
+        "unit": "count",
+        "value": 0
       }
     ],
     "repo": "alertkit",
@@ -276,6 +568,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-26T21:04:45Z",
+  "updated_at": "2026-12-29T05:02:25Z",
   "ver": 1
 }
