@@ -12,7 +12,7 @@ as a standalone, publishable crate.
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.1.0</td><td></td></tr>
-<tr><td>downloads</td><td>122</td><td><sub>↑</sub></td></tr>
+<tr><td>downloads</td><td>130</td><td><sub>↑</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
 <tr><td>ci.pass_rate.30d</td><td>75.0 %</td><td><sub>↓</sub></td></tr>
 <tr><td>ci.runs_completed.30d</td><td>16</td><td><sub>↑</sub></td></tr>
@@ -49,7 +49,7 @@ as a standalone, publishable crate.
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| alertkit | 0.1.0 | 122 | 0 | 0 | n/a | 7 | false | false |
+| alertkit | 0.1.0 | 130 | 0 | 0 | n/a | 7 | false | false |
 </details>
 
 ```mermaid
@@ -74,7 +74,7 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| alertkit | 0.1.0 | 122 | 0 | 0 | n/a | 7 | false | false |
+| alertkit | 0.1.0 | 130 | 0 | 0 | n/a | 7 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 
